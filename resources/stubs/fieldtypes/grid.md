@@ -1,0 +1,1 @@
+Build a set of rows for **{display}**. Click **Add Row** to create a new entry, then fill in each column described below. Drag a row by its handle to reorder it, and use the row's controls to duplicate or delete it. {instructions}

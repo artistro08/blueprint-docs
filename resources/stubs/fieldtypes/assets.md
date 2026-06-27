@@ -1,0 +1,1 @@
+Add files to **{display}**. Click the area to open the {container} asset browser, then upload new files or pick existing ones — you can also drag files straight onto the field. Drag the thumbnails to reorder them, and click a file to replace or remove it. {instructions}

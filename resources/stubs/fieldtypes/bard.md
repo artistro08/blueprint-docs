@@ -1,0 +1,1 @@
+Build the **{display}** content area with the rich text editor. Type to add text, then highlight it and use the toolbar to format (headings, bold, italic, links, lists, quotes). Click the **+** button to insert a content block — each available block is described below. Drag a block by its handle to reorder it, and use its menu to duplicate or delete it. {instructions}

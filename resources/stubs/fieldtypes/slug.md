@@ -1,0 +1,1 @@
+The **{display}** is the URL-friendly version of the title, used in the page's web address. It fills in automatically from the title, but you can edit it. Use lowercase words separated by hyphens, with no spaces or special characters. {instructions}

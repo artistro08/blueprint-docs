@@ -1,0 +1,1 @@
+Assemble **{display}** from flexible blocks. Click the **+** button to add a block, choosing from the available types described below, then fill in its fields. Drag blocks to reorder them, and use a block's menu to duplicate, disable, or delete it. {instructions}

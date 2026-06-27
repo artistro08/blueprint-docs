@@ -1,0 +1,1 @@
+Link one or more {taxonomies} to this entry in **{display}**. Start typing to search existing terms and click one to select it, or type a new name and create it on the fly. Selected terms appear as tags — click the × on a tag to remove it. {instructions}

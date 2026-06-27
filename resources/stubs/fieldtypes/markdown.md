@@ -1,0 +1,1 @@
+Write formatted text for **{display}** using Markdown. Use `#` for headings, `**bold**`, `_italic_`, `-` to start a bullet list, and `[text](https://example.com)` for links. The editor shows a live preview of how it will look. {instructions}

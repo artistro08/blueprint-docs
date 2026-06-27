@@ -1,0 +1,1 @@
+Set where **{display}** points. Pick an entry from your site to link to it directly, or switch to a custom URL to link somewhere specific, including external sites. Leave it empty for no link. {instructions}
